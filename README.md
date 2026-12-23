@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Eizou (Windows 11 Fluent Edition)
 
 A minimalist, fluidly animated Windows 11 YouTube downloader by [theabduazimm.uz](https://theabduazimm.uz), powered by `yt-dlp`, bundled `FFmpeg`, and `PySide6`.
@@ -21,3 +22,7 @@ Run `build_exe.bat`. To add another language before rebuilding, drop a `.js` fil
 
 ---
 Created by AbduazimM • [theabduazimm.uz](https://theabduazimm.uz)
+=======
+# Eizou
+Program to download videos from youtube 
+>>>>>>> 5f49fa14d96585e4acf070ca401d0054402756c4
